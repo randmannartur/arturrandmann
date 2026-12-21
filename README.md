@@ -4,6 +4,17 @@ Based in Tallinn, Estonia. Vocational qualification in junior software developme
 
 I am interested in practical IT support, product engineering, system integration and automation.
 
+## Portfolio navigation
+
+| Project | Focus | Details |
+|---|---|---|
+| MEGA-JARVIS | AI agents, automation, reliability | [Architecture and engineering cases](projects/mega-jarvis.md) |
+| ColdBridge | Warehouse digitalisation | [Project overview](projects/other-projects.md#coldbridge--logistics-prototype) |
+| AI Media Studio | Multimedia automation | [Project overview](projects/other-projects.md#ai-media-studio) |
+| Client Radar | Opportunity discovery | [Project overview](projects/other-projects.md#client-radar) |
+
+[Engineering workflow, verification and security](engineering.md)
+
 ## Selected personal projects
 
 ### MEGA-JARVIS — AI automation platform
